@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Day I Become a Cyber Hero</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HOME ================= -->
+
+    <section id="home">
+
+        <p class="pixel">
+            MY <span class="perfect-day">PERFECT DAY</span>
+        </p>
+
+        <h1>
+            THE DAY I BECOME<br>
+            A <span class="cyber-security">CYBER HERO</span>
+        </h1>
+
+        <p>
+            Welcome, future Cyber Hero.
+            Complete the missions and test your digital safety skills.
+        </p>
+
+        <button onclick="goTo('mission1')">
+            START MISSION
+        </button>
+
+    </section>
+
+
+    <!-- ================= MISSION 1 ================= -->
+
+    <section id="mission1">
+
+        <p class="pixel">
+            MISSION 01 / 03
+        </p>
+
+        <h2>
+            SPOT THE PHISH
+        </h2>
+
+        <p>
+            Three messages have arrived.
+            Only ONE is a phishing attempt.
+            Can you find it?
+        </p>
+
+
+        <div class="phish-container">
+
+
+            <!-- MESSAGE 1 -->
+
+            <div class="phish-card"
+                 onclick="choosePhish(1)">
+
+                <h3>
+                    MESSAGE 01
+                </h3>
+
+                <p>
+                    <b>From:</b>
+                    school@school.edu
+                </p>
+
+                <p>
+                    Your class schedule has been updated.
+                    Please check your student portal.
+                </p>
+
+            </div>
+
+
+            <!-- MESSAGE 2 -->
+
+            <div class="phish-card"
+                 onclick="choosePhish(2)">
+
+                <h3>
+                    MESSAGE 02
+                </h3>
+
+                <p>
+                    <b>From:</b>
+                    rewards@example.com
+                </p>
+
+                <p>
+                    CONGRATS! You have won a FREE PRIZE.
+                    Click here IMMEDIATELY to claim it!
+                </p>
+
+            </div>
+
+
+            <!-- MESSAGE 3 -->
+
+            <div class="phish-card"
+                 onclick="choosePhish(3)">
+
+                <h3>
+                    MESSAGE 03
+                </h3>
+
+                <p>
+                    <b>From:</b>
+                    library@school.edu
+                </p>
+
+                <p>
+                    Your library book is due Friday.
+                    Please return it on time.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <p id="feedback1" class="feedback"></p>
+
+
+        <button id="next1"
+                class="hidden"
+                onclick="goTo('mission2')">
+
+            MISSION 02 →
+
+        </button>
+
+    </section>
+
+
+    <!-- ================= MISSION 2 ================= -->
+
+    <section id="mission2">
+
+        <p class="pixel">
+            MISSION 02 / 03
+        </p>
+
+        <h2>
+            BUILD A STRONG PASSWORD
+        </h2>
+
+        <p>
+            Create an example password
+            that follows the safety rules.
+        </p>
+
+
+        <input
+            id="password"
+            type="text"
+            placeholder="Type an example password"
+        >
+
+
+        <br>
+
+
+        <button onclick="checkPassword()">
+            CHECK PASSWORD
+        </button>
+
+
+        <p id="feedback2"
+           class="feedback">
+        </p>
+
+
+        <button id="next2"
+                class="hidden"
+                onclick="goTo('mission3')">
+
+            MISSION 03 →
+
+        </button>
+
+    </section>
+
+
+    <!-- ================= MISSION 3 ================= -->
+
+    <section id="mission3">
+
+        <p class="pixel">
+            MISSION 03 / 03
+        </p>
+
+        <h2>
+            DESKTOP ANOMALY
+        </h2>
+
+        <p>
+            Something doesn't belong on this desktop.
+            <br>
+            Find the unusual application.
+        </p>
+
+
+        <!-- FAKE DESKTOP -->
+
+        <div class="desktop">
+
+
+            <div class="desktop-bar">
+
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+
+                <span class="desktop-title">
+                    CYBER HERO DESKTOP
+                </span>
+
+            </div>
+
+
+            <div class="app-grid">
+
+
+                <!-- Browser -->
+
+                <div class="app"
+                     onclick="desktopChoice(false)">
+
+                    <div class="app-icon">
+                        🌐
+                    </div>
+
+                    <span class="app-name">
+                        Browser
+                    </span>
+
+                </div>
+
+
+                <!-- Files -->
+
+                <div class="app"
+                     onclick="desktopChoice(false)">
+
+                    <div class="app-icon">
+                        📁
+                    </div>
+
+                    <span class="app-name">
+                        Files
+                    </span>
+
+                </div>
+
+
+                <!-- Mail -->
+
+                <div class="app"
+                     onclick="desktopChoice(false)">
+
+                    <div class="app-icon">
+                        ✉️
+                    </div>
+
+                    <span class="app-name">
+                        Mail
+                    </span>
+
+                </div>
+
+
+                <!-- Music -->
+
+                <div class="app"
+                     onclick="desktopChoice(false)">
+
+                    <div class="app-icon">
+                        🎵
+                    </div>
+
+                    <span class="app-name">
+                        Music
+                    </span>
+
+                </div>
+
+
+                <!-- Notes -->
+
+                <div class="app"
+                     onclick="desktopChoice(false)">
+
+                    <div class="app-icon">
+                        📝
+                    </div>
+
+                    <span class="app-name">
+                        Notes
+                    </span>
+
+                </div>
+
+
+                <!-- Photos -->
+
+                <div class="app"
+                     onclick="desktopChoice(false)">
+
+                    <div class="app-icon">
+                        📷
+                    </div>
+
+                    <span class="app-name">
+                        Photos
+                    </span>
+
+                </div>
+
+
+                <!-- Settings -->
+
+                <div class="app"
+                     onclick="desktopChoice(false)">
+
+                    <div class="app-icon">
+                        ⚙️
+                    </div>
+
+                    <span class="app-name">
+                        Settings
+                    </span>
+
+                </div>
+
+
+                <!-- UNUSUAL APP -->
+
+                <div class="app suspicious"
+                     onclick="desktopChoice(true)">
+
+                    <div class="app-icon">
+                        ⚠️
+                    </div>
+
+                    <span class="app-name">
+                        Free_Cash.exe
+                    </span>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+        <p id="feedback3"
+           class="feedback">
+        </p>
+
+
+        <button id="finish"
+                class="hidden"
+                onclick="goTo('finish')">
+
+            FINISH →
+
+        </button>
+
+    </section>
+
+
+    <!-- ================= FINAL ================= -->
+
+    <section id="finish">
+
+        <p class="pixel">
+            MISSION COMPLETE
+        </p>
+
+        <h1>
+            YOU ARE A<br>
+            <span class="cyber-security">
+                CYBER HERO!
+            </span>
+        </h1>
+
+        <p>
+            You completed all the missions.
+            Stay smart. Stay safe. Stay curious.
+        </p>
+
+        <button onclick="goTo('home')">
+            PLAY AGAIN
+        </button>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
